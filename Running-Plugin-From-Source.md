@@ -11,7 +11,7 @@ The Community Edition is more than sufficient for our purposes. It is free to do
 [Click Here to Download Intellij IDEA Community Edition](https://www.jetbrains.com/idea/)
 
 # Clone The Plugin Repo
-Go ahead and open Intellij IDEA. Select **Get From VCS **(version control system) in the top-right corner of the welcome screen.
+Go ahead and open Intellij IDEA. Select **Get From VCS ** (version control system) in the top-right corner of the welcome screen.
 
 ![intellij idea welcome screen](https://i.imgur.com/o6ovVUo.png)
 
