@@ -24,5 +24,5 @@ On the left side of the Intellij window, select the **Project** tab if it is not
 
 ![Launching RuneLite from Intellij](https://i.imgur.com/w5eZCOZ.png)
 
-After doing this once you may simply click the green arrow icon in the top-right corner of the window to launch the client, or alternatively you can use the keyboard shortcut # Shift+F10.
+After doing this once you may simply click the green arrow icon in the top-right corner of the window to launch the client, or alternatively you can use the keyboard shortcut #Shift+F10.
 
