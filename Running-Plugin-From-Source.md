@@ -3,6 +3,7 @@ Before utilizing this plugin via this repository I would recommended launching y
 
 # Download & Install the Java SDK
 Visit this page from Oracle to find the Java Standard Development Kit installation instructions for your operating system:
+
 [Java SDK Installation Instructions](https://docs.oracle.com/en/java/javase/11/install/overview-jdk-installation.html)
 
 # Install the Intellij IDEA IDE
@@ -11,6 +12,7 @@ The Community Edition is more than sufficient for our purposes. It is free to do
 
 # Clone The Plugin Repo
 Go ahead and open Intellij IDEA. Select **Get From VCS **(version control system) in the top-right corner of the welcome screen.
+
 ![intellij idea welcome screen](https://i.imgur.com/o6ovVUo.png)
 
 Make sure that your version control software is set to **Git**. Paste our GitHub repository's URL (https://github.com/Ferrariic/bot-detector) into the URL field, and if desired select a custom directory for the files to be placed into.
