@@ -69,3 +69,12 @@ If you just want to make sure the plugin builds, you can prevent loading the plu
 
 ![](https://i.imgur.com/CIjEDmK.png)
 
+# "I'm Having Trouble Getting This to Work"
+
+The best place to get help is on our [Discord](https://discord.com/invite/JCAGpcjbfP).
+
+# "I've Found a Bug!!" 
+
+Feel free to open an issue [here](https://github.com/Bot-detector/bot-detector/issues).
+
+Also, you can join the `#plugin-issues` channel on our [Discord](https://discord.com/invite/JCAGpcjbfP).
