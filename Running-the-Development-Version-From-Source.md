@@ -65,9 +65,10 @@ If you have installed Bot-Detector through RuneLite's Plugin Hub and launch the 
 Open up RuneLite as you normally would an uninstall the Bot-Detector plugin. Now whenever you launch from source, you'll just have the development version of the plugin.
 
 ## Option 2: Comment Out Loading the Plugin
-If you just want to make sure the plugin builds, you can prevent loading the plugin into RuneLite. Comment out the following line in the BotDetectorPluginTest class:
+To leave the version of the plugin from the Plugin Hub installed, and to temporarily replace it with the development version, you can comment out the following line in the BotDetectorPluginTest class:
 
 ![](https://i.imgur.com/CIjEDmK.png)
+
 
 # "I'm Having Trouble Getting This to Work."
 
