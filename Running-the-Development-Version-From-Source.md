@@ -69,7 +69,7 @@ If you just want to make sure the plugin builds, you can prevent loading the plu
 
 ![](https://i.imgur.com/CIjEDmK.png)
 
-# "I'm Having Trouble Getting This to Work"
+# "I'm Having Trouble Getting This to Work."
 
 The best place to get help is on our [Discord](https://discord.com/invite/JCAGpcjbfP).
 
