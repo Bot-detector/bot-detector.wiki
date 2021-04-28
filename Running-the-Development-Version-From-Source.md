@@ -18,6 +18,25 @@ If it is set to the `master` branch, simply click on `master` in the bottom-righ
 
 ![Image detailing how to checkout our development branch.](https://i.imgur.com/rBIg0N1.png)
 
-# Setting up Environment Variables
+# Setting up VM Options
 
 By default the plugin is set to use resources from our production API. This is normally fine, but often as we make changes to our development branch it necessitates altered functionality of the API. We do not want to risk breaking the version of the latest release of the plugin on RuneLite's Plugin Hub, so we have a separate instance of the API running for developer testing. It is **HIGHLY** recommended that you set your development environment to utilize the developer API address to be able to have the development version of the plugin operate correctly.
+
+Navigate to the top of your editor and find the configuration dropdown menu, which is shown below:
+![](https://i.imgur.com/ZCQJ09l.png)
+
+If you have run our plugin from source before, you can simply edit the existing configuration. If not, you will not have any preexisting configurations and will need to create one.
+
+Hit the `+` button in the top-right corner of the Edit Configurations window and select `Application`.
+
+![](https://i.imgur.com/INKBCSu.png)
+
+On Windows, you should set your configuration options to match the ones below:
+
+![](https://i.imgur.com/GVCHEob.png)
+
+On Linux, you may want to utilize OpenJDK instead:
+
+![](https://i.imgur.com/36688bw.png)
+
+The most important configuration option to set is to add `-DBotDetectorAPIPath=https://www.osrsbotdetector.com/dev` to `VM Options`. If you do not see a text field for `VM Options` press **ALT+V** to have it appear.
