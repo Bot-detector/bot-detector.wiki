@@ -14,6 +14,6 @@ You can check to see if you are on the correct branch in the bottom-right corner
 
 It should be set to the `develop` branch.
 
-If it is set to the `master` branch, simply click on `master` in the bottom-right corner of your window, click on `develop`, and then select `Checkout and Rebase onto Current`.
+If it is set to the `master` branch, simply click on `master` in the bottom-right corner of your window, click on `develop` under `Local Branches`, and then select `Checkout and Rebase onto Current`.
 
 ![Image detailing how to checkout our development branch.](https://i.imgur.com/rBIg0N1.png)
