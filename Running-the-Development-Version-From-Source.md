@@ -25,7 +25,7 @@ By default the plugin is set to use resources from our production API. This is n
 Navigate to the top of your editor and find the configuration dropdown menu, which is shown below:
 ![](https://i.imgur.com/ZCQJ09l.png)
 
-If you have run our plugin from source before, you can simply edit the existing configuration. If not, you will not have any preexisting configurations and will need to create one.
+If you have run our plugin from source before, you can simply edit the existing run configuration. If not, you will not have any preexisting run configurations and will need to create one.
 
 Hit the `+` button in the top-right corner of the Edit Configurations window and select `Application`.
 
@@ -44,3 +44,22 @@ In any case, the most important configuration option to set is to add
 `-DBotDetectorAPIPath=https://www.osrsbotdetector.com/dev` 
 
 to `VM Options`. If you do not see a text field for `VM Options` press **ALT+V** to have it appear.
+
+# Building and Running the Development Branch
+
+Right-click on `build.gradle` and select `Build Module 'botdetector'`:
+
+![](https://i.imgur.com/bmJED7X.png)
+
+# CAUTION: If You've Installed Bot-Detector From RuneLite's Plugin Hub
+
+If you have installed Bot-Detector through RuneLite's Plugin Hub in your client and launch the plugin from the source code, you will end up running the client with **TWO** instances of the plugin. Things might still work, but your in-game experience may suffer depending on how the two branches are set up at the time. You can resolve this in two ways:
+
+## Uninstall the Bot-Detector Plugin
+Open up RuneLite as you normally would an uninstall the Bot-Detector plugin. Now whenever you launch from source, you'll just have the development version.
+
+## Comment Out Loading the Plugin
+If you just want to make sure the plugin builds, you can comment out loading the plugin into RuneLite. Comment out the following line in the BotDetectorPluginTest class:
+
+![](https://i.imgur.com/CIjEDmK.png)
+
