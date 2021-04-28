@@ -77,4 +77,4 @@ The best place to get help is on our [Discord](https://discord.com/invite/JCAGpc
 
 Feel free to open an issue [here](https://github.com/Bot-detector/bot-detector/issues).
 
-Also, you can join the `#plugin-issues` channel on our [Discord](https://discord.com/invite/JCAGpcjbfP).
+Also, you can post your findings in the `#plugin-issues` channel on our [Discord](https://discord.com/invite/JCAGpcjbfP).
