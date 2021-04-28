@@ -51,6 +51,12 @@ Right-click on `build.gradle` and select `Build Module 'botdetector'`:
 
 ![](https://i.imgur.com/bmJED7X.png)
 
+Right-click on the BotDetectorPluginTest.java class and select `Create ''BotDetectorPluginText.main()'... `
+
+![](https://i.imgur.com/pyE9YDB.png)
+
+If you've already set up your run configuration as detailed in the first section of this guide, you can go ahead and press **Ctrl+Shift+F10** to run RuneLite with the plugin. If not you'll have to right-click on the BotDetectorPluginTest.java class again and press `Run 'bot-detector'`.
+
 # CAUTION: If You've Installed Bot-Detector From RuneLite's Plugin Hub
 
 If you have installed Bot-Detector through RuneLite's Plugin Hub and launch the plugin from the source code, you will end up running the client with **TWO** instances of the plugin. Things might still work, but your in-game experience may suffer depending on how the two branches are set up at the time. You can resolve this in two ways:
