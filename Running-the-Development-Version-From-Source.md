@@ -59,15 +59,19 @@ If you've already set up your run configuration as detailed in the first section
 
 # CAUTION: If You've Installed Bot-Detector From RuneLite's Plugin Hub
 
-If you have installed Bot-Detector through RuneLite's Plugin Hub and launch the plugin from the source code, you will end up running the client with **TWO** instances of the plugin. Things might still work, but your in-game experience may suffer depending on how the two branches are set up at the time. You can resolve this in two ways:
+If you have installed Bot-Detector through RuneLite's Plugin Hub and launch the plugin from the source code you will end up running the client with **TWO** instances of the plugin. Things might still work, but your in-game experience may suffer greatly. To mitigate unpredictable behavior, we recommend you perform one of the two options below:
 
-## Option 1: Uninstall the Bot-Detector Plugin
-Open up RuneLite as you normally would an uninstall the Bot-Detector plugin. Now whenever you launch from source, you'll just have the development version of the plugin.
-
-## Option 2: Comment Out Loading the Plugin
+## Option 1 (Recommended): Comment Out a Line to Prevent Double-Loading:
 To leave the version of the plugin from the Plugin Hub installed, and to temporarily replace it with the development version, you can comment out the following line in the BotDetectorPluginTest class:
 
 ![](https://i.imgur.com/CIjEDmK.png)
+
+The release version of the plugin will still be there whenever you launch RuneLite normally.
+
+## Option 2: Uninstall the Bot-Detector Plugin
+Open up RuneLite as you normally would and uninstall the Bot-Detector plugin. Now whenever you launch from source, you'll just have the development version of the plugin.
+
+
 
 
 # "I'm Having Trouble Getting This to Work."
