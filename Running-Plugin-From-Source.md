@@ -1,6 +1,3 @@
-#CAUTION
-Before utilizing this plugin via this repository I would recommended launching your RuneLite client and uninstalling the Bot-Detector plugin from the Plugin Hub if you have it installed. Launching from source and having the version from the Plugin Hub installed will cause two instances of the Bot-Detector plugin to run on launch which may cause instability or oddities to occur.
-
 # Download & Install the Java SDK
 Visit this page from Oracle to find the Java Standard Development Kit installation instructions for your operating system:
 
@@ -15,7 +12,7 @@ Go ahead and open Intellij IDEA. Select **Get From VCS** (version control system
 
 ![intellij idea welcome screen](https://i.imgur.com/o6ovVUo.png)
 
-Make sure that your version control software is set to **Git**. Paste our GitHub repository's URL (https://github.com/Ferrariic/bot-detector) into the URL field, and if desired select a custom directory for the files to be placed into.
+Make sure that your version control software is set to **Git**. Paste our GitHub repository's URL (https://github.com/Bot-detector/bot-detector) into the URL field, and if desired select a custom directory for the files to be placed into.
 ![Cloning Git Repo in Intellij IDEA](https://i.imgur.com/K1BQQH4.png)
 
 # Launching RuneLite With the Plugin
