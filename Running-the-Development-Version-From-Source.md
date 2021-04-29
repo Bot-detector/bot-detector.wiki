@@ -41,7 +41,7 @@ On Linux, you may want to utilize OpenJDK instead:
 
 In any case, the most important configuration option to set is to add
  
-`-DBotDetectorAPIPath=https://www.osrsbotdetector.com/dev` 
+`-ea -DBotDetectorAPIPath=https://www.osrsbotdetector.com/dev` 
 
 to `VM Options`. If you do not see a text field for `VM Options` press **ALT+V** to have it appear.
 
